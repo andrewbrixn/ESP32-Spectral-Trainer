@@ -1,0 +1,30 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# macOS specific files
+.DS_Store
+Icon?
+._*
+
+# Logs and temporary files
+logs/
+*.log
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Exported models and reports (optional, comment out if you want to commit them)
+# *.h
+# *.pdf
